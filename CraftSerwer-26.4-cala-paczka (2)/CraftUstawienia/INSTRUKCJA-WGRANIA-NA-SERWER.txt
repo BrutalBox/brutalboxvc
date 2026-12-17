@@ -1,0 +1,36 @@
+CraftUstawienia (BoxPvP /ustawienia) — Jak zbudować i wgrać na serwer (Minecraft 26.4)
+========================================================================================
+
+KROK 1: ZBUDOWANIE PLIKU .JAR (na Twoim komputerze)
+1. Rozpakuj pobrany plik CraftUstawienia-26.4-plugin.zip do nowego folderu (np. na Pulpicie).
+2. Zainstaluj Java 21 (JDK 21) oraz Apache Maven (jeśli jeszcze ich nie masz).
+3. Otwórz terminal / Wiersz polecenia (CMD) w folderze CraftUstawienia/ (tam gdzie jest plik pom.xml) i wpisz:
+      mvn package
+4. Po kilkunastu sekundach gotowy plik pluginu pojawi się w podfolderze:
+      target/CraftUstawienia-1.0.0.jar
+
+KROK 2: WYMAGANE PLUGINY TOWARZYSZĄCE NA SERWERZE
+Aby gracze od razu zarabiali pieniądze i mieli rangi + mnożniki, wgraj na serwer (Paper / Purpur 26.4):
+- LuckPerms (do rang i permisji z naszego kreatora)
+- EssentialsX (daje komendę /warp, /sklep i system kont bankowych)
+- Vault (łączy nasz plugin z ekonomią EssentialsX — albo bez Vault działa komenda /eco give)
+
+KROK 3: WGRANIE PLUGINU NA HOSTING SERWERA
+1. Zaloguj się do panelu swojego hostingu (np. Craftserve, TitanAxe, IceHost, Pukawka, Pterodactyl)
+   lub połącz się przez program FileZilla (SFTP).
+2. Wejdź do głównego katalogu serwera -> folder: plugins/
+3. Przeciągnij i wgraj plik: CraftUstawienia-1.0.0.jar do folderu plugins/.
+   (Możesz od razu wgrać także nasz drugi plugin: CraftSkrzynie-1.0.0.jar!)
+4. Jeśli chcesz użyć swojej zmodyfikowanej konfiguracji od razu:
+   - Uruchom serwer i zatrzymaj go (utworzy folder plugins/CraftUstawienia/),
+   - Podmień plik plugins/CraftUstawienia/config.yml tym wygenerowanym w naszym kreatorze.
+
+KROK 4: RESTART I TEST W GRZE
+1. Zrestartuj serwer (pełny restart, nie /reload).
+2. Wpisz w konsoli serwera komendy z zakładki "Eksport /lp", aby nadać graczom permisje:
+   - craftustawienia.use
+   - craftustawienia.autosell
+   - craftustawienia.autocompress
+   - craftustawienia.autopickup
+3. Wejdź do gry i wpisz /ustawienia — otworzy się okienko GUI BoxPvP!
+4. Przetestuj kopanie np. Diamentów lub Żelaza w trybie Survival — zobaczysz ActionBar z zarobkiem i auto-przerabianie 9 -> 1!

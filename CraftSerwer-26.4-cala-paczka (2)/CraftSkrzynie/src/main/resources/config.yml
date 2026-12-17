@@ -1,0 +1,174 @@
+# ========================================================
+# CraftSkrzynie - Konfiguracja skrzyń dla Minecraft 26.4
+# Plik: plugins/CraftSkrzynie/config.yml
+# ========================================================
+
+settings:
+  prefix: "<bold><gradient:#F59E0B:#EA580C>[Skrzynie]</gradient></bold> "
+  no-permission: "<red>Nie masz uprawnień do tej komendy!"
+  preview-title: "<dark_gray>Podgląd: <gold>{crate}"
+
+crates:
+  zwykla:
+    display-name: "Skrzynia Zwykła"
+    accent-color: "#38BDF8"
+    block-type: "CHEST"
+    sound: "ENTITY_PLAYER_LEVELUP"
+    key:
+      material: "TRIPWIRE_HOOK"
+      name: "<color:#38BDF8><bold>Klucz do Skrzyni Zwykłej</bold></color>"
+      lore:
+        - "<gray>Kliknij PPM na skrzynię, aby ją otworzyć"
+        - "<dark_gray>ID: zwykla"
+    rewards:
+      zw_1:
+        name: "Pakiet Żelaza (x16)"
+        type: "item"
+        material: "IRON_INGOT"
+        amount: 16
+        weight: 35
+        broadcast: false
+      zw_2:
+        name: "Diamenty Startowe (x4)"
+        type: "item"
+        material: "DIAMOND"
+        amount: 4
+        weight: 25
+        broadcast: false
+      zw_3:
+        name: "Złote Jabłka (x3)"
+        type: "item"
+        material: "GOLDEN_APPLE"
+        amount: 3
+        weight: 20
+        broadcast: false
+      zw_4:
+        name: "Sakiewka 1 000$"
+        type: "command"
+        material: "EMERALD"
+        amount: 1
+        weight: 15
+        broadcast: false
+        command: "eco give %player% 1000"
+      zw_5:
+        name: "Kilof Górnika (Wydajność IV)"
+        type: "item"
+        material: "DIAMOND_PICKAXE"
+        amount: 1
+        weight: 5
+        broadcast: true
+        enchantments:
+          - "EFFICIENCY:4"
+          - "UNBREAKING:3"
+
+  vip:
+    display-name: "Skrzynia VIP"
+    accent-color: "#F59E0B"
+    block-type: "ENDER_CHEST"
+    sound: "UI_TOAST_CHALLENGE_COMPLETE"
+    key:
+      material: "NETHER_STAR"
+      name: "<color:#F59E0B><bold>Złoty Klucz VIP</bold></color>"
+      lore:
+        - "<gray>Kliknij PPM na skrzynię, aby ją otworzyć"
+        - "<dark_gray>ID: vip"
+    rewards:
+      vip_1:
+        name: "Bloki Diamentu (x4)"
+        type: "item"
+        material: "DIAMOND_BLOCK"
+        amount: 4
+        weight: 30
+        broadcast: false
+      vip_2:
+        name: "Sztabki Netherite (x2)"
+        type: "item"
+        material: "NETHERITE_INGOT"
+        amount: 2
+        weight: 25
+        broadcast: false
+      vip_3:
+        name: "Kox Jabłko (x1)"
+        type: "item"
+        material: "ENCHANTED_GOLDEN_APPLE"
+        amount: 1
+        weight: 20
+        broadcast: true
+      vip_4:
+        name: "Nagroda 10 000$"
+        type: "command"
+        material: "GOLD_BLOCK"
+        amount: 1
+        weight: 15
+        broadcast: false
+        command: "eco give %player% 10000"
+      vip_5:
+        name: "Ranga VIP na 7 dni"
+        type: "command"
+        material: "NAME_TAG"
+        amount: 1
+        weight: 10
+        broadcast: true
+        command: "lp user %player% parent addtemp vip 7d"
+
+  legendarna:
+    display-name: "Skrzynia Legendarna"
+    accent-color: "#A855F7"
+    block-type: "BARREL"
+    sound: "ENTITY_ENDER_DRAGON_GROWL"
+    key:
+      material: "AMETHYST_SHARD"
+      name: "<color:#A855F7><bold>Kryształowy Klucz Legendarny</bold></color>"
+      lore:
+        - "<gray>Kliknij PPM na skrzynię, aby ją otworzyć"
+        - "<dark_gray>ID: legendarna"
+    rewards:
+      leg_1:
+        name: "Miecz Tytana (Ostrość V)"
+        type: "item"
+        material: "NETHERITE_SWORD"
+        amount: 1
+        weight: 25
+        broadcast: true
+        enchantments:
+          - "SHARPNESS:5"
+          - "UNBREAKING:3"
+          - "FIRE_ASPECT:2"
+          - "MENDING:1"
+      leg_2:
+        name: "Kilof Netherytowy (Szczęście III)"
+        type: "item"
+        material: "NETHERITE_PICKAXE"
+        amount: 1
+        weight: 25
+        broadcast: true
+        enchantments:
+          - "EFFICIENCY:5"
+          - "FORTUNE:3"
+          - "UNBREAKING:3"
+          - "MENDING:1"
+      leg_3:
+        name: "Elytra + Fajerwerki"
+        type: "item"
+        material: "ELYTRA"
+        amount: 1
+        weight: 20
+        broadcast: true
+        enchantments:
+          - "UNBREAKING:3"
+          - "MENDING:1"
+      leg_4:
+        name: "Totem Nieśmiertelności (x2)"
+        type: "item"
+        material: "TOTEM_OF_UNDYING"
+        amount: 2
+        weight: 20
+        broadcast: false
+      leg_5:
+        name: "Ranga VIP+ na 14 dni"
+        type: "command"
+        material: "BEACON"
+        amount: 1
+        weight: 10
+        broadcast: true
+        command: "lp user %player% parent addtemp vipplus 14d"

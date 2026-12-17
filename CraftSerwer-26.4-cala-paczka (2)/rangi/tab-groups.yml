@@ -1,0 +1,67 @@
+# Konfiguracja grup dla pluginu TAB (plugins/TAB/groups.yml) — Minecraft 26.4
+# Kolejność sortowania: od najwyższej wagi do najniższej
+
+owner:
+  tabprefix: "<bold><gradient:#FF4D6D:#D90429>[♛ ᴏᴡɴᴇʀ]</gradient></bold> <color:#FF4D6D>"
+  tagprefix: "<bold><gradient:#FF4D6D:#D90429>[♛ ᴏᴡɴᴇʀ]</gradient></bold> <color:#FF4D6D>"
+admin:
+  tabprefix: "<bold><gradient:#FF7B47:#E8481D>[❖ ᴀᴅᴍɪɴ]</gradient></bold> <color:#FF6B3D>"
+  tagprefix: "<bold><gradient:#FF7B47:#E8481D>[❖ ᴀᴅᴍɪɴ]</gradient></bold> <color:#FF6B3D>"
+dev:
+  tabprefix: "<bold><gradient:#D14B47:#99221F>[⚙ ᴅᴇᴠ]</gradient></bold> <color:#E0524D>"
+  tagprefix: "<bold><gradient:#D14B47:#99221F>[⚙ ᴅᴇᴠ]</gradient></bold> <color:#E0524D>"
+mod:
+  tabprefix: "<bold><gradient:#C066D1:#863094>[⚔ ᴍᴏᴅ]</gradient></bold> <color:#C066D1>"
+  tagprefix: "<bold><gradient:#C066D1:#863094>[⚔ ᴍᴏᴅ]</gradient></bold> <color:#C066D1>"
+team:
+  tabprefix: "<bold><gradient:#47A8F5:#0D75C4>[★ ᴛᴇᴀᴍ]</gradient></bold> <color:#47A8F5>"
+  tagprefix: "<bold><gradient:#47A8F5:#0D75C4>[★ ᴛᴇᴀᴍ]</gradient></bold> <color:#47A8F5>"
+ekipa:
+  tabprefix: "<bold><gradient:#5EEAD4:#0D9488>[⚑ ᴇᴋɪᴘᴀ]</gradient></bold> <color:#2DD4BF>"
+  tagprefix: "<bold><gradient:#5EEAD4:#0D9488>[⚑ ᴇᴋɪᴘᴀ]</gradient></bold> <color:#2DD4BF>"
+helper:
+  tabprefix: "<bold><gradient:#4CE06A:#16A334>[✚ ʜᴇʟᴘᴇʀ]</gradient></bold> <color:#4CE06A>"
+  tagprefix: "<bold><gradient:#4CE06A:#16A334>[✚ ʜᴇʟᴘᴇʀ]</gradient></bold> <color:#4CE06A>"
+support:
+  tabprefix: "<bold><gradient:#4DA6FF:#0077E6>[♥ ꜱᴜᴘᴘᴏʀᴛ]</gradient></bold> <color:#4DA6FF>"
+  tagprefix: "<bold><gradient:#4DA6FF:#0077E6>[♥ ꜱᴜᴘᴘᴏʀᴛ]</gradient></bold> <color:#4DA6FF>"
+youtube:
+  tabprefix: "<bold><gradient:#FF595E:#CC2127>[▶ ʏᴏᴜᴛᴜʙᴇ]</gradient></bold> <color:#FF4D52>"
+  tagprefix: "<bold><gradient:#FF595E:#CC2127>[▶ ʏᴏᴜᴛᴜʙᴇ]</gradient></bold> <color:#FF4D52>"
+twitch:
+  tabprefix: "<bold><gradient:#B488FA:#8246D9>[◈ ᴛᴡɪᴛᴄʜ]</gradient></bold> <color:#A875FF>"
+  tagprefix: "<bold><gradient:#B488FA:#8246D9>[◈ ᴛᴡɪᴛᴄʜ]</gradient></bold> <color:#A875FF>"
+god:
+  tabprefix: "<bold><gradient:#FDBA74:#F97316>[⚡ ɢᴏᴅ]</gradient></bold> <color:#FB923C>"
+  tagprefix: "<bold><gradient:#FDBA74:#F97316>[⚡ ɢᴏᴅ]</gradient></bold> <color:#FB923C>"
+omega:
+  tabprefix: "<bold><gradient:#66C7FF:#009EFF>[Ω ᴏᴍᴇɢᴀ]</gradient></bold> <color:#38BDF8>"
+  tagprefix: "<bold><gradient:#66C7FF:#009EFF>[Ω ᴏᴍᴇɢᴀ]</gradient></bold> <color:#38BDF8>"
+titan:
+  tabprefix: "<bold><gradient:#C084FC:#9333EA>[❂ ᴛɪᴛᴀɴ]</gradient></bold> <color:#C084FC>"
+  tagprefix: "<bold><gradient:#C084FC:#9333EA>[❂ ᴛɪᴛᴀɴ]</gradient></bold> <color:#C084FC>"
+aquatic:
+  tabprefix: "<bold><gradient:#67E8F9:#06B6D4>[≈ ᴀǫᴜᴀᴛɪᴄ]</gradient></bold> <color:#22D3EE>"
+  tagprefix: "<bold><gradient:#67E8F9:#06B6D4>[≈ ᴀǫᴜᴀᴛɪᴄ]</gradient></bold> <color:#22D3EE>"
+elite:
+  tabprefix: "<bold><gradient:#F98BB8:#DB4B87>[✦ ᴇʟɪᴛᴇ]</gradient></bold> <color:#F472B6>"
+  tagprefix: "<bold><gradient:#F98BB8:#DB4B87>[✦ ᴇʟɪᴛᴇ]</gradient></bold> <color:#F472B6>"
+mvp:
+  tabprefix: "<bold><gradient:#5CE1FF:#029EDB>[♦ ᴍᴠᴘ]</gradient></bold> <color:#38BDF8>"
+  tagprefix: "<bold><gradient:#5CE1FF:#029EDB>[♦ ᴍᴠᴘ]</gradient></bold> <color:#38BDF8>"
+pro:
+  tabprefix: "<bold><gradient:#3EDB7C:#128C43>[▲ ᴘʀᴏ]</gradient></bold> <color:#34D399>"
+  tagprefix: "<bold><gradient:#3EDB7C:#128C43>[▲ ᴘʀᴏ]</gradient></bold> <color:#34D399>"
+vipplus:
+  tabprefix: "<bold><gradient:#FDE047:#F59E0B>[✧ ᴠɪᴘ+]</gradient></bold> <color:#FBBF24>"
+  tagprefix: "<bold><gradient:#FDE047:#F59E0B>[✧ ᴠɪᴘ+]</gradient></bold> <color:#FBBF24>"
+vip:
+  tabprefix: "<bold><gradient:#F0B654:#BA7E29>[★ ᴠɪᴘ]</gradient></bold> <color:#F59E0B>"
+  tagprefix: "<bold><gradient:#F0B654:#BA7E29>[★ ᴠɪᴘ]</gradient></bold> <color:#F59E0B>"
+default:
+  tabprefix: "<bold><gradient:#8294A6:#4E5B69>[• ᴘʟᴀʏᴇʀ]</gradient></bold> <color:#CBD5E1>"
+  tagprefix: "<bold><gradient:#8294A6:#4E5B69>[• ᴘʟᴀʏᴇʀ]</gradient></bold> <color:#CBD5E1>"
+
+_DEFAULT_:
+  tabprefix: "%luckperms-prefix%"
+  tagprefix: "%luckperms-prefix%"

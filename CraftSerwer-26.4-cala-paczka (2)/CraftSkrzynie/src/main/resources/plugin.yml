@@ -1,0 +1,23 @@
+name: CraftSkrzynie
+version: 1.0.0
+main: pl.craftranks.skrzynie.CraftSkrzyniePlugin
+api-version: '26.4'
+author: CraftRanks
+description: Prosty i lekki plugin na skrzynie i klucze dla serwera Minecraft 26.4
+
+commands:
+  skrzynia:
+    description: Zarządzanie skrzyniami i kluczami
+    aliases: [skrzynie, crate, crates]
+    usage: /skrzynia <ustaw|usun|klucz|podglad|reload>
+
+permissions:
+  craftskrzynie.use:
+    description: Pozwala otwierać skrzynie kluczem
+    default: true
+  craftskrzynie.preview:
+    description: Pozwala sprawdzać drop ze skrzyni (LPM)
+    default: true
+  craftskrzynie.admin:
+    description: Pozwala ustawiać skrzynie i rozdawać klucze
+    default: op

@@ -1,0 +1,21 @@
+CraftSerwer 26.4 — Pełna paczka (Rangi LuckPerms + CraftSkrzynie + CraftUstawienia BoxPvP)
+================================================================================================
+
+UWAGA: Do folderu plugins/ na serwerze wgrywa się wyłącznie pliki .JAR (nie plik .ZIP!).
+
+OPCJA A — PRZEZ GITHUB (BEZ INSTALOWANIA JAVY I MAVENA NA KOMPUTERZE!):
+1. Załóż darmowe nowe repozytorium na github.com (np. moj-serwer-26-4).
+2. Rozpakuj tę paczkę .zip i wrzuć całą zawartość do repozytorium
+   (ważne: musi się tam znaleźć ukryty folder ".github/workflows/build-plugins.yml"!).
+3. Wejdź w zakładkę "Actions" na GitHubie -> kliknij uruchomiony build ->
+   na samym dole pobierz paczkę "Gotowe-Pluginy-26.4-JAR" (zawiera oba gotowe pliki .jar!).
+
+OPCJA B — NA TWOIM KOMPUTERZE (WINDOWS / MAC):
+1. Rozpakuj ten plik .zip i kliknij 2x "ZBUDUJ-PLUGINY-DO-JAR.bat"
+   (wymagana Java 21 + Maven). W folderze GOTOWE-DO-WGRANIA-JAR pojawią się oba .jar.
+
+WGRANIE NA SERWER PAPER / PURPUR 26.4:
+1. Wgraj przez panel hostingu lub SFTP do folderu plugins/:
+   - LuckPerms (.jar), EssentialsX (.jar), Vault (.jar)
+   - CraftSkrzynie-1.0.0.jar oraz CraftUstawienia-1.0.0.jar
+2. Zrestartuj serwer i wklej do konsoli komendy z pliku rangi/luckperms-komendy.txt.

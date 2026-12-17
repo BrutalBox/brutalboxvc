@@ -1,0 +1,650 @@
+{
+  "groups": {
+    "owner": {
+      "permissions": [
+        {
+          "permission": "*",
+          "value": true
+        }
+      ],
+      "parents": [
+        "admin"
+      ],
+      "meta": {
+        "weight": 100,
+        "prefix": "<bold><gradient:#FF4D6D:#D90429>[♛ ᴏᴡɴᴇʀ]</gradient></bold> <color:#FF4D6D>"
+      }
+    },
+    "admin": {
+      "permissions": [
+        {
+          "permission": "luckperms.*",
+          "value": true
+        },
+        {
+          "permission": "litebans.ban",
+          "value": true
+        },
+        {
+          "permission": "litebans.unban",
+          "value": true
+        },
+        {
+          "permission": "essentials.gamemode.*",
+          "value": true
+        },
+        {
+          "permission": "essentials.give",
+          "value": true
+        },
+        {
+          "permission": "essentials.god",
+          "value": true
+        },
+        {
+          "permission": "essentials.broadcast",
+          "value": true
+        },
+        {
+          "permission": "craftskrzynie.admin",
+          "value": true
+        },
+        {
+          "permission": "craftustawienia.admin",
+          "value": true
+        }
+      ],
+      "parents": [
+        "mod"
+      ],
+      "meta": {
+        "weight": 98,
+        "prefix": "<bold><gradient:#FF7B47:#E8481D>[❖ ᴀᴅᴍɪɴ]</gradient></bold> <color:#FF6B3D>"
+      }
+    },
+    "dev": {
+      "permissions": [
+        {
+          "permission": "worldedit.*",
+          "value": true
+        },
+        {
+          "permission": "worldguard.*",
+          "value": true
+        },
+        {
+          "permission": "essentials.gamemode.*",
+          "value": true
+        },
+        {
+          "permission": "luckperms.editor",
+          "value": true
+        },
+        {
+          "permission": "plugman.use",
+          "value": true
+        }
+      ],
+      "parents": [
+        "mod"
+      ],
+      "meta": {
+        "weight": 95,
+        "prefix": "<bold><gradient:#D14B47:#99221F>[⚙ ᴅᴇᴠ]</gradient></bold> <color:#E0524D>"
+      }
+    },
+    "mod": {
+      "permissions": [
+        {
+          "permission": "litebans.tempban",
+          "value": true
+        },
+        {
+          "permission": "essentials.invsee",
+          "value": true
+        },
+        {
+          "permission": "essentials.ecsee",
+          "value": true
+        },
+        {
+          "permission": "essentials.tphere",
+          "value": true
+        },
+        {
+          "permission": "essentials.clearinventory",
+          "value": true
+        }
+      ],
+      "parents": [
+        "helper"
+      ],
+      "meta": {
+        "weight": 90,
+        "prefix": "<bold><gradient:#C066D1:#863094>[⚔ ᴍᴏᴅ]</gradient></bold> <color:#C066D1>"
+      }
+    },
+    "team": {
+      "permissions": [
+        {
+          "permission": "worldedit.selection.*",
+          "value": true
+        },
+        {
+          "permission": "essentials.tp",
+          "value": true
+        },
+        {
+          "permission": "essentials.fly",
+          "value": true
+        }
+      ],
+      "parents": [
+        "helper"
+      ],
+      "meta": {
+        "weight": 88,
+        "prefix": "<bold><gradient:#47A8F5:#0D75C4>[★ ᴛᴇᴀᴍ]</gradient></bold> <color:#47A8F5>"
+      }
+    },
+    "ekipa": {
+      "permissions": [
+        {
+          "permission": "essentials.tp",
+          "value": true
+        },
+        {
+          "permission": "essentials.fly",
+          "value": true
+        },
+        {
+          "permission": "essentials.vanish",
+          "value": true
+        },
+        {
+          "permission": "essentials.chat.color",
+          "value": true
+        },
+        {
+          "permission": "worldedit.selection.*",
+          "value": true
+        }
+      ],
+      "parents": [
+        "helper"
+      ],
+      "meta": {
+        "weight": 87,
+        "prefix": "<bold><gradient:#5EEAD4:#0D9488>[⚑ ᴇᴋɪᴘᴀ]</gradient></bold> <color:#2DD4BF>"
+      }
+    },
+    "helper": {
+      "permissions": [
+        {
+          "permission": "litebans.warn",
+          "value": true
+        },
+        {
+          "permission": "essentials.tp",
+          "value": true
+        },
+        {
+          "permission": "essentials.vanish",
+          "value": true
+        },
+        {
+          "permission": "essentials.helpop.receive",
+          "value": true
+        }
+      ],
+      "parents": [
+        "support"
+      ],
+      "meta": {
+        "weight": 85,
+        "prefix": "<bold><gradient:#4CE06A:#16A334>[✚ ʜᴇʟᴘᴇʀ]</gradient></bold> <color:#4CE06A>"
+      }
+    },
+    "support": {
+      "permissions": [
+        {
+          "permission": "essentials.mute",
+          "value": true
+        },
+        {
+          "permission": "essentials.kick",
+          "value": true
+        },
+        {
+          "permission": "essentials.helpop.receive",
+          "value": true
+        },
+        {
+          "permission": "essentials.chat.color",
+          "value": true
+        }
+      ],
+      "parents": [
+        "default"
+      ],
+      "meta": {
+        "weight": 80,
+        "prefix": "<bold><gradient:#4DA6FF:#0077E6>[♥ ꜱᴜᴘᴘᴏʀᴛ]</gradient></bold> <color:#4DA6FF>"
+      }
+    },
+    "youtube": {
+      "permissions": [
+        {
+          "permission": "essentials.nick",
+          "value": true
+        },
+        {
+          "permission": "essentials.chat.format",
+          "value": true
+        },
+        {
+          "permission": "essentials.fly",
+          "value": true
+        }
+      ],
+      "parents": [
+        "vipplus"
+      ],
+      "meta": {
+        "weight": 72,
+        "prefix": "<bold><gradient:#FF595E:#CC2127>[▶ ʏᴏᴜᴛᴜʙᴇ]</gradient></bold> <color:#FF4D52>"
+      }
+    },
+    "twitch": {
+      "permissions": [
+        {
+          "permission": "essentials.nick",
+          "value": true
+        },
+        {
+          "permission": "essentials.chat.format",
+          "value": true
+        },
+        {
+          "permission": "essentials.fly",
+          "value": true
+        }
+      ],
+      "parents": [
+        "vipplus"
+      ],
+      "meta": {
+        "weight": 70,
+        "prefix": "<bold><gradient:#B488FA:#8246D9>[◈ ᴛᴡɪᴛᴄʜ]</gradient></bold> <color:#A875FF>"
+      }
+    },
+    "god": {
+      "permissions": [
+        {
+          "permission": "essentials.sethome.multiple.god",
+          "value": true
+        },
+        {
+          "permission": "essentials.kits.god",
+          "value": true
+        },
+        {
+          "permission": "essentials.nick",
+          "value": true
+        },
+        {
+          "permission": "essentials.keepxp",
+          "value": true
+        }
+      ],
+      "parents": [
+        "omega"
+      ],
+      "meta": {
+        "weight": 65,
+        "prefix": "<bold><gradient:#FDBA74:#F97316>[⚡ ɢᴏᴅ]</gradient></bold> <color:#FB923C>"
+      }
+    },
+    "omega": {
+      "permissions": [
+        {
+          "permission": "essentials.kits.omega",
+          "value": true
+        },
+        {
+          "permission": "essentials.sethome.multiple.omega",
+          "value": true
+        },
+        {
+          "permission": "essentials.condense",
+          "value": true
+        }
+      ],
+      "parents": [
+        "titan"
+      ],
+      "meta": {
+        "weight": 60,
+        "prefix": "<bold><gradient:#66C7FF:#009EFF>[Ω ᴏᴍᴇɢᴀ]</gradient></bold> <color:#38BDF8>"
+      }
+    },
+    "titan": {
+      "permissions": [
+        {
+          "permission": "essentials.fly",
+          "value": true
+        },
+        {
+          "permission": "essentials.kits.titan",
+          "value": true
+        },
+        {
+          "permission": "essentials.sethome.multiple.titan",
+          "value": true
+        }
+      ],
+      "parents": [
+        "aquatic"
+      ],
+      "meta": {
+        "weight": 55,
+        "prefix": "<bold><gradient:#C084FC:#9333EA>[❂ ᴛɪᴛᴀɴ]</gradient></bold> <color:#C084FC>"
+      }
+    },
+    "aquatic": {
+      "permissions": [
+        {
+          "permission": "essentials.kits.aquatic",
+          "value": true
+        },
+        {
+          "permission": "essentials.waterwalk",
+          "value": true
+        },
+        {
+          "permission": "essentials.ptime",
+          "value": true
+        }
+      ],
+      "parents": [
+        "elite"
+      ],
+      "meta": {
+        "weight": 50,
+        "prefix": "<bold><gradient:#67E8F9:#06B6D4>[≈ ᴀǫᴜᴀᴛɪᴄ]</gradient></bold> <color:#22D3EE>"
+      }
+    },
+    "elite": {
+      "permissions": [
+        {
+          "permission": "essentials.repair.all",
+          "value": true
+        },
+        {
+          "permission": "essentials.kits.elite",
+          "value": true
+        },
+        {
+          "permission": "essentials.clearinventory",
+          "value": true
+        }
+      ],
+      "parents": [
+        "mvp"
+      ],
+      "meta": {
+        "weight": 45,
+        "prefix": "<bold><gradient:#F98BB8:#DB4B87>[✦ ᴇʟɪᴛᴇ]</gradient></bold> <color:#F472B6>"
+      }
+    },
+    "mvp": {
+      "permissions": [
+        {
+          "permission": "essentials.heal",
+          "value": true
+        },
+        {
+          "permission": "essentials.sethome.multiple.mvp",
+          "value": true
+        },
+        {
+          "permission": "essentials.kits.mvp",
+          "value": true
+        }
+      ],
+      "parents": [
+        "pro"
+      ],
+      "meta": {
+        "weight": 40,
+        "prefix": "<bold><gradient:#5CE1FF:#029EDB>[♦ ᴍᴠᴘ]</gradient></bold> <color:#38BDF8>"
+      }
+    },
+    "pro": {
+      "permissions": [
+        {
+          "permission": "essentials.repair",
+          "value": true
+        },
+        {
+          "permission": "essentials.kits.pro",
+          "value": true
+        },
+        {
+          "permission": "essentials.ext",
+          "value": true
+        }
+      ],
+      "parents": [
+        "vipplus"
+      ],
+      "meta": {
+        "weight": 35,
+        "prefix": "<bold><gradient:#3EDB7C:#128C43>[▲ ᴘʀᴏ]</gradient></bold> <color:#34D399>"
+      }
+    },
+    "vipplus": {
+      "permissions": [
+        {
+          "permission": "essentials.feed",
+          "value": true
+        },
+        {
+          "permission": "essentials.kits.vipplus",
+          "value": true
+        },
+        {
+          "permission": "essentials.sethome.multiple.vipplus",
+          "value": true
+        }
+      ],
+      "parents": [
+        "vip"
+      ],
+      "meta": {
+        "weight": 30,
+        "prefix": "<bold><gradient:#FDE047:#F59E0B>[✧ ᴠɪᴘ+]</gradient></bold> <color:#FBBF24>"
+      }
+    },
+    "vip": {
+      "permissions": [
+        {
+          "permission": "essentials.hat",
+          "value": true
+        },
+        {
+          "permission": "essentials.workbench",
+          "value": true
+        },
+        {
+          "permission": "essentials.enderchest",
+          "value": true
+        },
+        {
+          "permission": "essentials.back",
+          "value": true
+        },
+        {
+          "permission": "essentials.chat.color",
+          "value": true
+        },
+        {
+          "permission": "essentials.sethome.multiple.vip",
+          "value": true
+        },
+        {
+          "permission": "essentials.kits.vip",
+          "value": true
+        }
+      ],
+      "parents": [
+        "default"
+      ],
+      "meta": {
+        "weight": 20,
+        "prefix": "<bold><gradient:#F0B654:#BA7E29>[★ ᴠɪᴘ]</gradient></bold> <color:#F59E0B>"
+      }
+    },
+    "default": {
+      "permissions": [
+        {
+          "permission": "essentials.spawn",
+          "value": true
+        },
+        {
+          "permission": "essentials.warp",
+          "value": true
+        },
+        {
+          "permission": "essentials.warp.list",
+          "value": true
+        },
+        {
+          "permission": "essentials.warps.*",
+          "value": true
+        },
+        {
+          "permission": "essentials.home",
+          "value": true
+        },
+        {
+          "permission": "essentials.sethome",
+          "value": true
+        },
+        {
+          "permission": "essentials.delhome",
+          "value": true
+        },
+        {
+          "permission": "essentials.tpa",
+          "value": true
+        },
+        {
+          "permission": "essentials.tpaccept",
+          "value": true
+        },
+        {
+          "permission": "essentials.tpdeny",
+          "value": true
+        },
+        {
+          "permission": "essentials.msg",
+          "value": true
+        },
+        {
+          "permission": "essentials.reply",
+          "value": true
+        },
+        {
+          "permission": "essentials.kit",
+          "value": true
+        },
+        {
+          "permission": "essentials.kits.gracz",
+          "value": true
+        },
+        {
+          "permission": "essentials.helpop",
+          "value": true
+        },
+        {
+          "permission": "essentials.rules",
+          "value": true
+        },
+        {
+          "permission": "essentials.list",
+          "value": true
+        },
+        {
+          "permission": "essentials.afk",
+          "value": true
+        },
+        {
+          "permission": "shopguiplus.shop",
+          "value": true
+        },
+        {
+          "permission": "shopguiplus.shops.*",
+          "value": true
+        },
+        {
+          "permission": "economyshopgui.shop.*",
+          "value": true
+        },
+        {
+          "permission": "economyshopgui.sellall.*",
+          "value": true
+        },
+        {
+          "permission": "economyshopgui.sellgui",
+          "value": true
+        },
+        {
+          "permission": "essentials.balance",
+          "value": true
+        },
+        {
+          "permission": "essentials.pay",
+          "value": true
+        },
+        {
+          "permission": "essentials.sell",
+          "value": true
+        },
+        {
+          "permission": "playerauctions.use",
+          "value": true
+        },
+        {
+          "permission": "craftskrzynie.use",
+          "value": true
+        },
+        {
+          "permission": "craftskrzynie.preview",
+          "value": true
+        },
+        {
+          "permission": "craftustawienia.use",
+          "value": true
+        },
+        {
+          "permission": "craftustawienia.autosell",
+          "value": true
+        },
+        {
+          "permission": "craftustawienia.autocompress",
+          "value": true
+        },
+        {
+          "permission": "craftustawienia.autopickup",
+          "value": true
+        }
+      ],
+      "parents": [],
+      "meta": {
+        "weight": 10,
+        "prefix": "<bold><gradient:#8294A6:#4E5B69>[• ᴘʟᴀʏᴇʀ]</gradient></bold> <color:#CBD5E1>"
+      }
+    }
+  }
+}

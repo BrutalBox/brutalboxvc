@@ -1,0 +1,158 @@
+# ================================================================
+# CraftUstawienia - Plugin BoxPvP (/ustawienia) dla Minecraft 26.4
+# Plik: plugins/CraftUstawienia/config.yml
+# ================================================================
+
+plugin:
+  gui-title: "Ustawienia Gracza · BoxPvP"
+  prefix: "<bold><gradient:#F59E0B:#EA580C>[BoxPvP]</gradient></bold> "
+  actionbar-format: "<green>+ <gold><bold>{money}$ <gray>({block}) <dark_gray>[{mult}x]"
+  no-permission: "<red>Nie masz uprawnień do tej funkcji!"
+
+defaults:
+  auto-sell: true
+  auto-compress: true
+  auto-pickup: true
+  actionbar: true
+
+economy:
+  mode: "vault" # vault (zalecane) lub command
+  fallback-command: "eco give %player% %amount%"
+
+multipliers:
+  vip: 1.25
+  vipplus: 1.5
+  mvp: 1.75
+  god: 2
+
+# Cena za wykopanie 1 sztuki bloku przy włączonej Auto-Sprzedaży
+sell-blocks:
+  STONE:
+    name: "Kamień"
+    price: 2.5
+    enabled: true
+  COBBLESTONE:
+    name: "Bruk"
+    price: 2
+    enabled: true
+  COAL_ORE:
+    name: "Ruda Węgla"
+    price: 8
+    enabled: true
+  COAL_BLOCK:
+    name: "Blok Węgla"
+    price: 28
+    enabled: true
+  IRON_ORE:
+    name: "Ruda Żelaza"
+    price: 15
+    enabled: true
+  IRON_BLOCK:
+    name: "Blok Żelaza"
+    price: 55
+    enabled: true
+  GOLD_ORE:
+    name: "Ruda Złota"
+    price: 24
+    enabled: true
+  GOLD_BLOCK:
+    name: "Blok Złota"
+    price: 90
+    enabled: true
+  DIAMOND_ORE:
+    name: "Ruda Diamentu"
+    price: 45
+    enabled: true
+  DIAMOND_BLOCK:
+    name: "Blok Diamentu"
+    price: 160
+    enabled: true
+  EMERALD_ORE:
+    name: "Ruda Szmaragdu"
+    price: 55
+    enabled: true
+  EMERALD_BLOCK:
+    name: "Blok Szmaragdu"
+    price: 200
+    enabled: true
+  OBSIDIAN:
+    name: "Obsydian"
+    price: 85
+    enabled: true
+  ANCIENT_DEBRIS:
+    name: "Pradawne Zgliszcza"
+    price: 250
+    enabled: true
+  NETHERITE_BLOCK:
+    name: "Blok Netherytu"
+    price: 450
+    enabled: true
+
+# Automatyczne przerabianie surowców na bloki (domyślnie 9 -> 1)
+compress-rules:
+  coal:
+    source: "COAL"
+    target: "COAL_BLOCK"
+    required: 9
+    result: 1
+    enabled: true
+  raw_iron:
+    source: "RAW_IRON"
+    target: "RAW_IRON_BLOCK"
+    required: 9
+    result: 1
+    enabled: true
+  iron:
+    source: "IRON_INGOT"
+    target: "IRON_BLOCK"
+    required: 9
+    result: 1
+    enabled: true
+  raw_gold:
+    source: "RAW_GOLD"
+    target: "RAW_GOLD_BLOCK"
+    required: 9
+    result: 1
+    enabled: true
+  gold:
+    source: "GOLD_INGOT"
+    target: "GOLD_BLOCK"
+    required: 9
+    result: 1
+    enabled: true
+  diamond:
+    source: "DIAMOND"
+    target: "DIAMOND_BLOCK"
+    required: 9
+    result: 1
+    enabled: true
+  emerald:
+    source: "EMERALD"
+    target: "EMERALD_BLOCK"
+    required: 9
+    result: 1
+    enabled: true
+  redstone:
+    source: "REDSTONE"
+    target: "REDSTONE_BLOCK"
+    required: 9
+    result: 1
+    enabled: true
+  lapis:
+    source: "LAPIS_LAZULI"
+    target: "LAPIS_BLOCK"
+    required: 9
+    result: 1
+    enabled: true
+  copper:
+    source: "COPPER_INGOT"
+    target: "COPPER_BLOCK"
+    required: 9
+    result: 1
+    enabled: true
+  netherite:
+    source: "NETHERITE_INGOT"
+    target: "NETHERITE_BLOCK"
+    required: 9
+    result: 1
+    enabled: true

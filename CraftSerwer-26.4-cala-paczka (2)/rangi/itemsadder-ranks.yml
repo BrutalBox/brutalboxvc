@@ -1,0 +1,84 @@
+# Plik: plugins/ItemsAdder/contents/ranks/configs/ranks.yml
+info:
+  namespace: ranks
+font_images:
+  rank_owner:
+    path: "ranks/rank-owner.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_admin:
+    path: "ranks/rank-admin.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_dev:
+    path: "ranks/rank-dev.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_mod:
+    path: "ranks/rank-mod.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_team:
+    path: "ranks/rank-team.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_ekipa:
+    path: "ranks/rank-ekipa.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_helper:
+    path: "ranks/rank-helper.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_support:
+    path: "ranks/rank-support.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_youtube:
+    path: "ranks/rank-youtube.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_twitch:
+    path: "ranks/rank-twitch.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_god:
+    path: "ranks/rank-god.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_omega:
+    path: "ranks/rank-omega.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_titan:
+    path: "ranks/rank-titan.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_aquatic:
+    path: "ranks/rank-aquatic.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_elite:
+    path: "ranks/rank-elite.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_mvp:
+    path: "ranks/rank-mvp.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_pro:
+    path: "ranks/rank-pro.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_vipplus:
+    path: "ranks/rank-vipplus.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_vip:
+    path: "ranks/rank-vip.png"
+    scale_ratio: 10
+    y_position: 8
+  rank_default:
+    path: "ranks/rank-default.png"
+    scale_ratio: 10
+    y_position: 8

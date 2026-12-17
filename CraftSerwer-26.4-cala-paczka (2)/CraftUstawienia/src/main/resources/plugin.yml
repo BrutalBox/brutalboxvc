@@ -1,0 +1,30 @@
+name: CraftUstawienia
+version: 1.0.0
+main: pl.craftranks.ustawienia.CraftUstawieniaPlugin
+api-version: '26.4'
+author: CraftRanks
+softdepend: [Vault, LuckPerms, Essentials]
+description: Plugin BoxPvP na /ustawienia (Auto-Sprzedaż, Auto-Przerabianie 9->1, Auto-Podnoszenie) dla Minecraft 26.4
+
+commands:
+  ustawienia:
+    description: Otwiera menu ustawień BoxPvP gracza
+    aliases: [settings, boxpvp, bp]
+    usage: /ustawienia [reload]
+
+permissions:
+  craftustawienia.use:
+    description: Otwiera menu /ustawienia
+    default: true
+  craftustawienia.autosell:
+    description: Pozwala włączyć Auto-Sprzedaż wykopanych bloków
+    default: true
+  craftustawienia.autocompress:
+    description: Pozwala włączyć Auto-Przerabianie surowców na bloki
+    default: true
+  craftustawienia.autopickup:
+    description: Pozwala włączyć automatyczne podnoszenie dropu do EQ
+    default: true
+  craftustawienia.admin:
+    description: Przeładowanie konfiguracji /ustawienia reload
+    default: op

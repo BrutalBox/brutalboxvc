@@ -1,0 +1,235 @@
+# =====================================================
+# CraftRanks - Kompletny skrypt konfiguracji LuckPerms (Minecraft 26.4)
+# Kompatybilny z Paper / Purpur 26.4 + LuckPerms + EssentialsX
+# Wklej po kolei w konsoli serwera (bez "/" na początku)
+# =====================================================
+
+# --- Ranga: Gracz (default) ---
+lp group default setweight 10
+lp group default meta setprefix 10 "<bold><gradient:#8294A6:#4E5B69>[• ᴘʟᴀʏᴇʀ]</gradient></bold> <color:#CBD5E1>"
+lp group default permission set essentials.spawn true
+lp group default permission set essentials.warp true
+lp group default permission set essentials.warp.list true
+lp group default permission set essentials.warps.* true
+lp group default permission set essentials.home true
+lp group default permission set essentials.sethome true
+lp group default permission set essentials.delhome true
+lp group default permission set essentials.tpa true
+lp group default permission set essentials.tpaccept true
+lp group default permission set essentials.tpdeny true
+lp group default permission set essentials.msg true
+lp group default permission set essentials.reply true
+lp group default permission set essentials.kit true
+lp group default permission set essentials.kits.gracz true
+lp group default permission set essentials.helpop true
+lp group default permission set essentials.rules true
+lp group default permission set essentials.list true
+lp group default permission set essentials.afk true
+lp group default permission set shopguiplus.shop true
+lp group default permission set shopguiplus.shops.* true
+lp group default permission set economyshopgui.shop.* true
+lp group default permission set economyshopgui.sellall.* true
+lp group default permission set economyshopgui.sellgui true
+lp group default permission set essentials.balance true
+lp group default permission set essentials.pay true
+lp group default permission set essentials.sell true
+lp group default permission set playerauctions.use true
+lp group default permission set craftskrzynie.use true
+lp group default permission set craftskrzynie.preview true
+lp group default permission set craftustawienia.use true
+lp group default permission set craftustawienia.autosell true
+lp group default permission set craftustawienia.autocompress true
+lp group default permission set craftustawienia.autopickup true
+
+# --- Ranga: VIP (vip) ---
+lp creategroup vip
+lp group vip setweight 20
+lp group vip parent add default
+lp group vip meta setprefix 20 "<bold><gradient:#F0B654:#BA7E29>[★ ᴠɪᴘ]</gradient></bold> <color:#F59E0B>"
+lp group vip permission set essentials.hat true
+lp group vip permission set essentials.workbench true
+lp group vip permission set essentials.enderchest true
+lp group vip permission set essentials.back true
+lp group vip permission set essentials.chat.color true
+lp group vip permission set essentials.sethome.multiple.vip true
+lp group vip permission set essentials.kits.vip true
+
+# --- Ranga: VIP+ (vipplus) ---
+lp creategroup vipplus
+lp group vipplus setweight 30
+lp group vipplus parent add vip
+lp group vipplus meta setprefix 30 "<bold><gradient:#FDE047:#F59E0B>[✧ ᴠɪᴘ+]</gradient></bold> <color:#FBBF24>"
+lp group vipplus permission set essentials.feed true
+lp group vipplus permission set essentials.kits.vipplus true
+lp group vipplus permission set essentials.sethome.multiple.vipplus true
+
+# --- Ranga: Pro (pro) ---
+lp creategroup pro
+lp group pro setweight 35
+lp group pro parent add vipplus
+lp group pro meta setprefix 35 "<bold><gradient:#3EDB7C:#128C43>[▲ ᴘʀᴏ]</gradient></bold> <color:#34D399>"
+lp group pro permission set essentials.repair true
+lp group pro permission set essentials.kits.pro true
+lp group pro permission set essentials.ext true
+
+# --- Ranga: MVP (mvp) ---
+lp creategroup mvp
+lp group mvp setweight 40
+lp group mvp parent add pro
+lp group mvp meta setprefix 40 "<bold><gradient:#5CE1FF:#029EDB>[♦ ᴍᴠᴘ]</gradient></bold> <color:#38BDF8>"
+lp group mvp permission set essentials.heal true
+lp group mvp permission set essentials.sethome.multiple.mvp true
+lp group mvp permission set essentials.kits.mvp true
+
+# --- Ranga: Elite (elite) ---
+lp creategroup elite
+lp group elite setweight 45
+lp group elite parent add mvp
+lp group elite meta setprefix 45 "<bold><gradient:#F98BB8:#DB4B87>[✦ ᴇʟɪᴛᴇ]</gradient></bold> <color:#F472B6>"
+lp group elite permission set essentials.repair.all true
+lp group elite permission set essentials.kits.elite true
+lp group elite permission set essentials.clearinventory true
+
+# --- Ranga: Aquatic (aquatic) ---
+lp creategroup aquatic
+lp group aquatic setweight 50
+lp group aquatic parent add elite
+lp group aquatic meta setprefix 50 "<bold><gradient:#67E8F9:#06B6D4>[≈ ᴀǫᴜᴀᴛɪᴄ]</gradient></bold> <color:#22D3EE>"
+lp group aquatic permission set essentials.kits.aquatic true
+lp group aquatic permission set essentials.waterwalk true
+lp group aquatic permission set essentials.ptime true
+
+# --- Ranga: Titan (titan) ---
+lp creategroup titan
+lp group titan setweight 55
+lp group titan parent add aquatic
+lp group titan meta setprefix 55 "<bold><gradient:#C084FC:#9333EA>[❂ ᴛɪᴛᴀɴ]</gradient></bold> <color:#C084FC>"
+lp group titan permission set essentials.fly true
+lp group titan permission set essentials.kits.titan true
+lp group titan permission set essentials.sethome.multiple.titan true
+
+# --- Ranga: Omega (omega) ---
+lp creategroup omega
+lp group omega setweight 60
+lp group omega parent add titan
+lp group omega meta setprefix 60 "<bold><gradient:#66C7FF:#009EFF>[Ω ᴏᴍᴇɢᴀ]</gradient></bold> <color:#38BDF8>"
+lp group omega permission set essentials.kits.omega true
+lp group omega permission set essentials.sethome.multiple.omega true
+lp group omega permission set essentials.condense true
+
+# --- Ranga: God (god) ---
+lp creategroup god
+lp group god setweight 65
+lp group god parent add omega
+lp group god meta setprefix 65 "<bold><gradient:#FDBA74:#F97316>[⚡ ɢᴏᴅ]</gradient></bold> <color:#FB923C>"
+lp group god permission set essentials.sethome.multiple.god true
+lp group god permission set essentials.kits.god true
+lp group god permission set essentials.nick true
+lp group god permission set essentials.keepxp true
+
+# --- Ranga: Twitch (twitch) ---
+lp creategroup twitch
+lp group twitch setweight 70
+lp group twitch parent add vipplus
+lp group twitch meta setprefix 70 "<bold><gradient:#B488FA:#8246D9>[◈ ᴛᴡɪᴛᴄʜ]</gradient></bold> <color:#A875FF>"
+lp group twitch permission set essentials.nick true
+lp group twitch permission set essentials.chat.format true
+lp group twitch permission set essentials.fly true
+
+# --- Ranga: YouTube (youtube) ---
+lp creategroup youtube
+lp group youtube setweight 72
+lp group youtube parent add vipplus
+lp group youtube meta setprefix 72 "<bold><gradient:#FF595E:#CC2127>[▶ ʏᴏᴜᴛᴜʙᴇ]</gradient></bold> <color:#FF4D52>"
+lp group youtube permission set essentials.nick true
+lp group youtube permission set essentials.chat.format true
+lp group youtube permission set essentials.fly true
+
+# --- Ranga: Support (support) ---
+lp creategroup support
+lp group support setweight 80
+lp group support parent add default
+lp group support meta setprefix 80 "<bold><gradient:#4DA6FF:#0077E6>[♥ ꜱᴜᴘᴘᴏʀᴛ]</gradient></bold> <color:#4DA6FF>"
+lp group support permission set essentials.mute true
+lp group support permission set essentials.kick true
+lp group support permission set essentials.helpop.receive true
+lp group support permission set essentials.chat.color true
+
+# --- Ranga: Helper (helper) ---
+lp creategroup helper
+lp group helper setweight 85
+lp group helper parent add support
+lp group helper meta setprefix 85 "<bold><gradient:#4CE06A:#16A334>[✚ ʜᴇʟᴘᴇʀ]</gradient></bold> <color:#4CE06A>"
+lp group helper permission set litebans.warn true
+lp group helper permission set essentials.tp true
+lp group helper permission set essentials.vanish true
+lp group helper permission set essentials.helpop.receive true
+
+# --- Ranga: Ekipa (ekipa) ---
+lp creategroup ekipa
+lp group ekipa setweight 87
+lp group ekipa parent add helper
+lp group ekipa meta setprefix 87 "<bold><gradient:#5EEAD4:#0D9488>[⚑ ᴇᴋɪᴘᴀ]</gradient></bold> <color:#2DD4BF>"
+lp group ekipa permission set essentials.tp true
+lp group ekipa permission set essentials.fly true
+lp group ekipa permission set essentials.vanish true
+lp group ekipa permission set essentials.chat.color true
+lp group ekipa permission set worldedit.selection.* true
+
+# --- Ranga: Team (team) ---
+lp creategroup team
+lp group team setweight 88
+lp group team parent add helper
+lp group team meta setprefix 88 "<bold><gradient:#47A8F5:#0D75C4>[★ ᴛᴇᴀᴍ]</gradient></bold> <color:#47A8F5>"
+lp group team permission set worldedit.selection.* true
+lp group team permission set essentials.tp true
+lp group team permission set essentials.fly true
+
+# --- Ranga: Mod (mod) ---
+lp creategroup mod
+lp group mod setweight 90
+lp group mod parent add helper
+lp group mod meta setprefix 90 "<bold><gradient:#C066D1:#863094>[⚔ ᴍᴏᴅ]</gradient></bold> <color:#C066D1>"
+lp group mod permission set litebans.tempban true
+lp group mod permission set essentials.invsee true
+lp group mod permission set essentials.ecsee true
+lp group mod permission set essentials.tphere true
+lp group mod permission set essentials.clearinventory true
+
+# --- Ranga: Dev (dev) ---
+lp creategroup dev
+lp group dev setweight 95
+lp group dev parent add mod
+lp group dev meta setprefix 95 "<bold><gradient:#D14B47:#99221F>[⚙ ᴅᴇᴠ]</gradient></bold> <color:#E0524D>"
+lp group dev permission set worldedit.* true
+lp group dev permission set worldguard.* true
+lp group dev permission set essentials.gamemode.* true
+lp group dev permission set luckperms.editor true
+lp group dev permission set plugman.use true
+
+# --- Ranga: Admin (admin) ---
+lp creategroup admin
+lp group admin setweight 98
+lp group admin parent add mod
+lp group admin meta setprefix 98 "<bold><gradient:#FF7B47:#E8481D>[❖ ᴀᴅᴍɪɴ]</gradient></bold> <color:#FF6B3D>"
+lp group admin permission set luckperms.* true
+lp group admin permission set litebans.ban true
+lp group admin permission set litebans.unban true
+lp group admin permission set essentials.gamemode.* true
+lp group admin permission set essentials.give true
+lp group admin permission set essentials.god true
+lp group admin permission set essentials.broadcast true
+lp group admin permission set craftskrzynie.admin true
+lp group admin permission set craftustawienia.admin true
+
+# --- Ranga: Owner (owner) ---
+lp creategroup owner
+lp group owner setweight 100
+lp group owner parent add admin
+lp group owner meta setprefix 100 "<bold><gradient:#FF4D6D:#D90429>[♛ ᴏᴡɴᴇʀ]</gradient></bold> <color:#FF4D6D>"
+lp group owner permission set * true
+
+# Nadawanie rangi graczowi (przykład dla 26.4):
+# lp user <NickGracza> parent set ekipa
+# lp user <NickGracza> parent set vip
+# lp user <NickGracza> parent set admin
