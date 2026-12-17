@@ -1,0 +1,24 @@
+name: Zbuduj Pluginy 26.4
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Zbuduj .jar
+        run: |
+          mkdir -p dist-jars
+          find . -name "pom.xml" -print0 | while IFS= read -r -d '' pom; do
+            dir="$(dirname "$pom")"
+            (cd "$dir" && mvn -B -q package)
+            cp "$dir"/target/*.jar dist-jars/ 2>/dev/null || true
+          done
+          rm -f dist-jars/original-*.jar
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Gotowe-Pluginy-26.4-JAR
+          path: dist-jars/*.jar
